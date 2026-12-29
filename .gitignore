@@ -1,10 +1,32 @@
+
+# Virtual environment
 .venv/
+
+# Dependencies
 node_modules/
+
+# Python cache
 __pycache__/
 *.pyc
+
+# Environment variables and secrets
+.env
+
+# IDE and editor
 .idea/
 .vscode/
+
+# Temporary files
+*.log
+*.tmp
+*.bak
+
+# Spark temporary files
 .spark-tmp/
 spark-warehouse/
 metastore_db/
 derby.log
+
+# Operating system files
+Thumbs.db
+.DS_Store
