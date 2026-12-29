@@ -1,0 +1,7 @@
+﻿tanggal,id_gudang,nama_gudang,wilayah_gudang,stok_akhir_ton,penerimaan_ton,penyaluran_ton,laju_7h_ton_per_hari,days_of_stock_coverage,status
+2026-12-30,G01,Gudang Contoh Medan,Sumatera Utara,57,32,31,30.428571428571427,1.8732394366197185,KRITIS
+2026-12-30,G02,Gudang Contoh Palembang,Sumatera Selatan,266,28,31,30.571428571428573,8.700934579439252,NORMAL
+2026-12-30,G03,Gudang Contoh Jakarta,DKI Jakarta,71,17,38,35.0,2.0285714285714285,KRITIS
+2026-12-30,G04,Gudang Contoh Semarang,Jawa Tengah,109,20,26,32.142857142857146,3.391111111111111,KRITIS
+2026-12-30,G05,Gudang Contoh Makassar,Sulawesi Selatan,295,31,26,32.0,9.21875,NORMAL
+2026-12-30,G06,Gudang Contoh Banjarmasin,Kalimantan Selatan,0,25,25,27.142857142857142,0.0,KRITIS

@@ -1,0 +1,20 @@
+{
+  "tanggal_terakhir": "2026-12-30",
+  "stok_terakhir_ton": 798,
+  "gudang_kritis": [
+    "G01",
+    "G03",
+    "G04",
+    "G06"
+  ],
+  "ambang_stok_ton": 100,
+  "ambang_coverage_hari": 7,
+  "window_hari": 7,
+  "holdout_hari": 7,
+  "mae_ma7": 22.081632653061227,
+  "rmse_ma7": 25.04840794391495,
+  "mae_naif": 32.42857142857143,
+  "rmse_naif": 38.23424045089876,
+  "bapanas_sumber": "https://data.badanpangan.go.id/datasetpublications/y7d/fdp_mei_2025",
+  "spark": "4.2.1"
+}

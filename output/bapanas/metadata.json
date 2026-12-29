@@ -1,0 +1,13 @@
+{
+  "sumber": "https://data.badanpangan.go.id/datasetpublications/y7d/fdp_mei_2025",
+  "file": "Data Distribusi Pangan.csv",
+  "sha256": "3a374997c422a2ab0a2c61a32c473b141d4317d65ebbc83fa0e05f1c6c03794b",
+  "waktu_utc": "2026-12-29T02:17:06.833856+00:00",
+  "spark": "4.2.1",
+  "baris_masuk": 27,
+  "duplikat_dihapus": 0,
+  "baris_valid": 27,
+  "baris_ditolak": 0,
+  "baris_beras": 23,
+  "volume_beras_kg": 135155
+}

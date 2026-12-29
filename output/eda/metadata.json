@@ -1,0 +1,10 @@
+{
+  "waktu_utc": "2026-12-28T07:06:16.900073+00:00",
+  "sha256": "b2991e8ea6fbd3d7f885999a87fc3beb53995cdab7776e5bd3d7974c11c0ffd3",
+  "snapshot": "data\\raw\\transaksi_b2991e8ea6fbd3d7.csv",
+  "baris_masuk": 720,
+  "duplikat_identik_dihapus": 0,
+  "baris_valid": 720,
+  "baris_ditolak": 0,
+  "spark": "4.2.1"
+}
